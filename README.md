@@ -1,318 +1,148 @@
 <div align="center">
 
-<!-- ============ HERO ============ -->
+<img src="https://avatars.githubusercontent.com/u/265020210?v=4" width="120" alt="Jelsinge Arun" />
 
-<img src="[https://avatars.githubusercontent.com/u/265020210?v=4](https://github.com/jelsingearun/jelsingearun/blob/main/05.jpg)" width="120" style="border-radius:50%;" alt="Jelsinge Arun" />
+# Jelsinge Arun
 
-# Hi 👋, I'm Jelsinge Arun
+**B.Tech Information Technology graduate (2026) · Entry-level Software Developer**
 
-### <samp>github.com/jelsingearun</samp>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=jelsingearun&style=for-the-badge&color=2EA9DF&label=PROFILE+VIEWS" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/jelsingearun?style=for-the-badge&color=2EA9DF&logo=github&label=FOLLOWERS" alt="Followers" />
-<img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=2EA9DF&label=PUBLIC%20REPOS&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjelsingearun" alt="Public Repos" />
-<img src="https://img.shields.io/badge/STARS-see%20stats%20card%20below-2EA9DF?style=for-the-badge&logo=github" alt="Stars" />
+[Portfolio](https://jelsinge-arun-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/arun-jelsinge-244949290/) · [Email](mailto:jelsingearun.2004@gmail.com) · [GitHub](https://github.com/jelsingearun)
 
 </div>
 
-<br/>
+## About
 
-## 👤 Who I Am
+I build end-to-end software across full-stack web applications, backend systems, data engineering, automation, and applied AI/ML projects. My work includes React and TypeScript applications, Python APIs and data pipelines, geospatial and computer-vision workflows, and database-backed tools with authentication and test coverage.
 
-I'm a final-year **B.Tech Information Technology** student (Malla Reddy University, Hyderabad) who builds **full-stack, AI-assisted systems** end-to-end — from a FastAPI service and a MongoDB schema up through a React UI, with computer vision and developer-tooling work mixed in along the way. I'd rather ship a working pipeline I can explain in a defense/interview than a tutorial clone.
+My recent projects combine practical implementation with engineering decisions around validation, access control, stock integrity, data flow, deployment, and maintainability. I am looking for entry-level software engineering, backend, full-stack, AI/ML, or data roles where I can contribute and continue developing strong production fundamentals.
 
-## 🛠️ What I Build
+## Technical Capabilities
 
-- **Full-stack civic-tech systems** — citizen-facing React apps backed by async FastAPI services and role-based access control
-- **Computer-vision pipelines** — OpenCV-based verification services with a documented path to swap in a trained YOLOv8 detector
-- **Developer automation tooling** — CLI utilities that scan, sanitize, and publish code safely, and ones that turn a codebase into review-ready documentation
-- **Data analytics case studies** — Python/Excel/Jupyter workflows that turn raw CSVs into segmented, profit-oriented or trend-oriented insight
+### Programming and Software Development
 
-## 🎯 Problems I Like Solving
+**Python** for FastAPI services, automation tools, ETL pipelines, image-processing workflows, and notebooks. **TypeScript** and **JavaScript** for React applications and Node.js/Express services. I use **HTML** and **CSS** for responsive interfaces, with **Liquid** for Shopify theme customization.
 
-A recurring thread across my repos: **taking a manual, error-prone process and putting a structured pipeline in front of it** — manual pothole inspection → AI-assisted citizen reporting; manually re-typing project code into a report → an automated `.docx` extractor; manually vetting a folder for secrets before pushing it public → an automated scanner with sanitization built in.
+### Frontend Engineering
 
-## 📍 Current Focus
+**React, Vite, Tailwind CSS, React Router, and responsive component architecture.** Practical experience includes dashboards, role-based views, forms, shopping flows, customer and admin interfaces, and interactive portfolio applications.
 
-Tightening the gaps between "project that works on my machine" and "project that's deployment-grade" — containerization, CI/CD, and trained (rather than heuristic) CV models are the next layer I'm actively building toward.
+### Backend Engineering and API Development
 
-<br/>
+**FastAPI, Express, Node.js, REST APIs, GraphQL, JWT authentication, role-based access control, webhooks, and application validation.** My projects include event-driven certificate workflows, ecommerce partner APIs, media and notification services, and database-backed applications.
 
-## 🧭 Tech Stack Intelligence Map
+### Databases and Data Management
 
-> Every badge below is backed by an actual dependency, import, or explicit mention found in a repository's code or README — nothing here is aspirational.
+**MySQL, PostgreSQL, MongoDB, SQLite, PGlite, SQL migrations, Drizzle ORM, Mongoose, and data modeling.** I have implemented seed and migration workflows, stock and integrity rules, and analytical SQL including CTEs and window functions.
 
-### 🧠 AI / Computer Vision
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/Ultralytics_YOLOv8-111F68?style=flat-square&logo=yolo&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pillow-3776AB?style=flat-square" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+### AI, Computer Vision, and Data
 
-### 📊 Data Science & Analytics
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Regression_%26_Trend_Analysis-2EA9DF?style=flat-square" />
-<img src="https://img.shields.io/badge/CSV_%2F_Tabular_Pipelines-2EA9DF?style=flat-square" />
+**OpenCV, NumPy, TensorFlow.js, YOLO-oriented workflows, LLM integrations, Jupyter, Pandas-style analysis, and document processing.** Work spans real-time detection, image verification, automated job discovery, LLM-assisted news rendering, and retail and suicide-rate data analysis.
 
-### 🐍 Core Programming Languages
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+### Testing and Quality Engineering
 
-### 🌐 Web Technologies
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" />
-<img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Create_React_App-09D3AC?style=flat-square&logo=createreactapp&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js_%2F_npm-339933?style=flat-square&logo=npm&logoColor=white" />
+**pytest, Vitest, Playwright, Newman/Postman, Node test runners, test data setup, API integration checks, and build/type validation.** I use focused unit, integration, end-to-end, and domain tests where they protect important behavior.
 
-### ⚙️ Backend & APIs
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Uvicorn-2A2A2A?style=flat-square" />
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" />
-<img src="https://img.shields.io/badge/Motor_(Async_MongoDB)-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+### Developer Tools and Engineering Practices
 
-### 🗄️ Databases
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+**Git, GitHub, GitHub CLI, Docker, Docker Compose, npm, Python environments, Vercel, and GitHub Actions.** I use migrations, environment templates, structured READMEs, and CI-oriented scripts to keep projects reproducible and maintainable.
 
-### 🌍 Geospatial
-<img src="https://img.shields.io/badge/Uber_H3-000000?style=flat-square&logo=uber&logoColor=white" />
+## Featured Projects
 
-### 🛠 Automation & Developer Tooling
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_CLI-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/python--docx-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-<img src="https://img.shields.io/badge/python--telegram--bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
-<img src="https://img.shields.io/badge/Discord_%2F_Slack_Webhooks-5865F2?style=flat-square&logo=discord&logoColor=white" />
+### CertiFlow — Certificate Issuance Platform
 
-### 🔐 Security Tooling (self-built)
-<img src="https://img.shields.io/badge/Secret_Scanning-FF4B4B?style=flat-square" />
-<img src="https://img.shields.io/badge/Shannon_Entropy_Detection-FF4B4B?style=flat-square" />
-<img src="https://img.shields.io/badge/Static_Risk_Analysis-FF4B4B?style=flat-square" />
+A certificate approval and issuance workflow for a skilling mission, covering spreadsheet imports, district/state approvals, quality scrutiny, PDF generation, delivery stand-ins, and public verification.
 
-<br/>
+**Implementation:** React and TypeScript interfaces over an Express service, PGlite/PostgreSQL storage, Drizzle migrations, JWT authentication, Zod validation, PDFKit certificate generation, QR codes, Redis/cache configuration, and role-specific workflows.
 
-## 🏗️ Featured Project Architecture Showcase
+**Stack:** React · TypeScript · Express · PostgreSQL/PGlite · Drizzle ORM · Zod · PDFKit · Docker · Playwright
 
-### 🚧 RoadCare — AI-Based Road Damage & Pothole Detection System
-**[→ Repository](https://github.com/jelsingearun/RoadCare---AI-Based-Road-Damage-Pothole-Detection-System)**
+[Repository](https://github.com/jelsingearun/CertiFlow-Skilling-Certificate-Issuance-Platform)
 
-**Purpose**
-Manual road-damage inspection by municipal authorities is slow and reactive. RoadCare turns it into a citizen-sourced, AI-assisted, geospatially-clustered pipeline — citizens report, the system verifies and groups reports, authorities triage and act.
+### StoreSync — E-Commerce and Partner Integration
 
-**Architecture Overview**
-```
-Citizen (React UI) → FastAPI API → Image Verification Layer → MongoDB
-                                          │
-                                          ▼
-                                 H3 Hexagonal Clustering
-                                          │
-                                          ▼
-                                Authority Dashboard (triage / repair tracking)
-```
-- **Input layer:** browser geolocation + image upload via the React/Vite citizen portal
-- **Processing layer:** FastAPI validates and authenticates the submission (JWT), then an OpenCV-based verification service scores the image (with a documented, ready-to-enable path to swap in a trained `YOLOv8x` detector for higher accuracy)
-- **Persistence layer:** MongoDB via the async `Motor` driver, with verification history stored separately from the report record for auditability
-- **Spatial layer:** verified reports are bucketed into hexagonal cells with **Uber H3** to form stable, square-grid-bias-free risk zones
-- **Output layer:** an authority dashboard for confidence-score review, risk-zone inspection, and repair-status tracking
+A store platform that combines a customer storefront, admin operations, inventory rules, GraphQL partner APIs, and webhook delivery without allowing overselling.
 
-**Tech Stack**
-React · Vite · Axios · React Router · Tailwind CSS &nbsp;|&nbsp; FastAPI · Uvicorn · Pydantic · Motor &nbsp;|&nbsp; OpenCV · NumPy · Pillow · Ultralytics YOLOv8 (documented integration) &nbsp;|&nbsp; MongoDB &nbsp;|&nbsp; Uber H3 &nbsp;|&nbsp; pytest (unit, integration, geospatial, DB, and frontend E2E suites)
+**Implementation:** React and TypeScript UI, Express and GraphQL-Yoga services, MySQL/PostgreSQL-compatible SQL migrations, stock reservation logic, HMAC-style integration patterns, seeded data, and Newman/Postman API coverage.
 
-**Key Features**
-- Citizen auth (signup/login) and authenticated, geotagged pothole reporting
-- AI-assisted image verification with a configurable confidence threshold
-- H3-based risk-zone clustering for proactive maintenance planning
-- Role-based access control separating citizen and authority workflows
-- Full test coverage across backend, geospatial logic, and frontend flows
+**Stack:** React · TypeScript · Express · GraphQL · MySQL · SQL migrations · Newman/Postman
 
-**Engineering Value**
-It's the clearest evidence of full-stack systems thinking in the portfolio: async API design, JWT-secured RBAC, a real (if intentionally lightweight and explainable) CV integration, a non-trivial geospatial algorithm, *and* self-aware documentation of its own limitations — low-light/blur sensitivity, and a non-transactional risk-zone rebuild window — which is the kind of honesty that reads well in a system-design interview.
+[Repository](https://github.com/jelsingearun/storesync-ecommerce)
 
----
+### RoadCare — AI-Assisted Road Damage Reporting
 
-### 🤖 GitHub Repo Automator
-**[→ Repository](https://github.com/jelsingearun/github-repo-automator)**
+A pothole reporting and municipal triage system that combines citizen submissions, image verification, geospatial clustering, and authority review workflows.
 
-**Purpose**
-Publishing many local or zipped projects to GitHub safely is tedious and risky — secrets get committed, repos go out with no README/LICENSE/.gitignore. This CLI automates the entire prepare → secure → publish pipeline.
+**Implementation:** React/Vite portal and FastAPI backend with JWT authentication and role-based access. OpenCV-based verification and Uber H3 clustering transform reports into risk zones, while MongoDB and Motor persist reports and repair history.
 
-**Architecture Overview**
-```
-Input (Folder / ZIP / Single File)
-        │
-        ▼
-  Security Scan  →  Secret Sanitization  →  Template Injection
-        │
-        ▼
- Git Init → Initial Commit → GitHub Repo Creation (via gh CLI) → Push
-```
+**Stack:** Python · FastAPI · React · MongoDB/Motor · OpenCV · NumPy · Uber H3 · pytest
 
-**Tech Stack**
-Python · Git · GitHub CLI (`gh`) · regex + Shannon-entropy secret detection · static dangerous-function analysis · Discord/Slack webhook notifications
+[Repository](https://github.com/jelsingearun/RoadCare---AI-Based-Road-Damage-Pothole-Detection-System)
 
-**Key Features**
-- Bulk-converts folders, ZIP archives, or single files into individually pushed GitHub repos
-- Custom secret scanner flags API keys, OAuth/JWT tokens, AWS credentials, and private keys, then auto-sanitizes them before commit
-- Flags risky functions (`eval`, `exec`, `os.system`, `subprocess.Popen`, `pickle.load`)
-- Auto-generates missing README, MIT LICENSE, `.gitignore` (language-aware), issue and PR templates
-- Dry-run mode, organization-repo support, and a local `repo_automation.log` audit trail
-- Documented benchmarks (e.g. ~3 minutes for 50 repositories on an 8-core/16GB reference machine)
+### Fresher Job Scout
 
-**Engineering Value**
-This is the strongest signal of security-conscious engineering in the portfolio — not just *building* a scanner, but documenting its own blind spots (false positives on high-entropy non-secrets, encoded/base64 secrets, binary files) and explicitly recommending it be paired with Bandit, Trivy, or Snyk rather than treated as a complete solution.
+An AI-assisted job discovery agent that scrapes public Reddit hiring channels, applies configurable filtering and ranking, and persists structured opportunities in MongoDB.
 
----
+**Implementation:** Python orchestration, scraper modules, MongoDB models, notification handling, and a command-line workflow designed for CPU-friendly local operation without a heavy local model or paid API requirement.
 
-### 🧰 ToolboxAI
-**[→ Repository](https://github.com/jelsingearun/toolboxai)** · **[→ Live App](https://toolboxai-iota.vercel.app)**
+**Stack:** Python · MongoDB · Public scraping · CLI automation
 
-**Purpose**
-The AI-tooling landscape changes weekly; ToolboxAI is a categorized directory that makes discovering the right tool (code gen, content creation, image generation, etc.) faster than a search engine.
+[Repository](https://github.com/jelsingearun/fresher-job-scout)
 
-**Architecture Overview**
-A Create React App single-page application renders a categorized, browsable catalog of AI tools and is deployed live on Vercel.
+### Ecommerce ETL and Data Warehouse
 
-**Tech Stack**
-React · JavaScript · CSS · HTML
+A complete ecommerce data preparation pipeline that generates raw data, extracts source records, applies transformations, loads a warehouse, and produces analytical SQL outputs.
 
-**Key Features**
-- Category-based browsing UI for AI tools across multiple use cases
-- Shipped and live in production, not just scaffolded
+**Implementation:** Python modules for extraction, transformation, loading, raw-data generation, benchmarking, and synthetic Azure-style storage; SQL warehouse concepts include fact/dimension modeling and analytical queries.
 
-**Engineering Value**
-Smallest of the featured projects by code volume, but it's evidence of full ownership through deployment — and it lines up with an ongoing interest in the AI product/tooling space rather than only the engineering side of AI.
+**Stack:** Python · SQL · ETL · Data modeling · Azure-style simulation
 
----
+[Repository](https://github.com/jelsingearun/Ecommerce-ETL-Data-Warehouse)
 
-### 📄 Project Code Extractor
-**[→ Repository](https://github.com/jelsingearun/project-code-extractor-main)**
+### OpenPulse
 
-**Purpose**
-Academic project defenses and reports need the full source code documented — manually copy-pasting files into Word is slow and error-prone.
+A local news-to-animation workflow that uses RSS feeds and LLM orchestration to produce structured, browser-rendered hyperframe presentations.
 
-**Architecture Overview**
-A Python CLI prompts for a project path and an output path, recursively scans the project, filters by a whitelist of extensions while skipping `node_modules` and minified files, then writes a structured `.docx` via `python-docx`, formatting each filename as a heading.
+**Implementation:** TypeScript and React frontend, Fastify/Express services, RSS parsing, prompt construction, LLM service integration, and HyperFrames rendering with Playwright support.
 
-**Tech Stack**
-Python · `python-docx`
+**Stack:** TypeScript · React · Fastify/Express · RSS · LLM integration · Playwright
 
-**Key Features**
-- Supports `.py .js .java .cpp .c .html .css .ts .kt .swift .php`
-- Skips dependency folders and minified bundles automatically
-- Graceful encoding-error handling and a file-count summary on completion
+[Repository](https://github.com/jelsingearun/Openpulse)
 
-**Engineering Value**
-A small tool, but a telling one — the generated `Project_Code_Documentation.docx` shows up *inside* the RoadCare repository itself, meaning this wasn't a one-off exercise but a utility actually built to support a larger project's deliverables.
+## Additional Engineering Work
 
----
+- [SentinelAI Weapon Detection](https://github.com/jelsingearun/weapondetection) — real-time threat detection with FastAPI, MongoDB, React, camera streaming, and Telegram alerts.
+- [Driver Drowsiness Detection](https://github.com/jelsingearun/dr) — camera-based eye, head, face, and mouth monitoring with an alert system.
+- [Academix](https://github.com/jelsingearun/academix) — academic collaboration and peer-matching platform built with React, Express, MongoDB, and TensorFlow.js workflows.
+- [GitHub Repo Automator](https://github.com/jelsingearun/github-repo-automator) — Python CLI for repository preparation, secret scanning, template injection, Git initialization, and bulk publishing.
+- [Project Code Extractor](https://github.com/jelsingearun/project-code-extractor-main) — Python utility that recursively extracts selected source files into a structured Word document.
+- [E-Commerce Retail Analysis](https://github.com/jelsingearun/retail-shopping-trends-main) — Python and Excel analysis for purchasing, discount, customer, and profitability insights.
+- [Suicide Rate Analysis](https://github.com/jelsingearun/sucide-rate-detection-project-main) — Jupyter-based statistical analysis of public suicide-rate data.
+- [Purelane Shopify Theme](https://github.com/jelsingearun/purelane-theme) — Shopify Liquid theme customization for storefront discovery and evaluation workflows.
+- [BakingGo](https://github.com/jelsingearun/bakinggo) · [Live](https://bakinggo.vercel.app) — React/TypeScript application with Vite and Express tooling.
+- [ToolboxAI](https://github.com/jelsingearun/toolboxai) · [Live](https://toolboxai-iota.vercel.app) — React catalog of AI tools.
+- [Personal Portfolio](https://github.com/jelsingearun/Jelsinge-Arun-Portfolio) · [Live](https://jelsinge-arun-portfolio.vercel.app) — React/TypeScript portfolio application with server tooling.
+- [Archive Converter](https://github.com/jelsingearun/archive-converter) — Python archive conversion utility.
+- [Email Automation](https://github.com/jelsingearun/Email-Automation) — Python application for automated email workflows.
 
-### 🛍️ Retail Shopping Trends Analysis
-**[→ Repository](https://github.com/jelsingearun/retail-shopping-trends-main)**
-
-**Purpose**
-A profit-optimization case study: turn a raw Kaggle retail transactions dataset into ranked, actionable business recommendations.
-
-**Architecture Overview**
-Kaggle CSV → Python analysis (cross-checked in Microsoft Excel) → segmented `reports/` and `visualizations/` outputs.
-
-**Tech Stack**
-Python · Microsoft Excel
-
-**Key Features**
-- **Beginner-tier questions:** category profitability, discount effectiveness, seasonal strategy, gender-based marketing, high-value customer identification
-- **Intermediate-tier questions:** purchase-frequency segmentation, rating-driven pricing strategy, location-based expansion insights, payment-method profitability, subscription-value analysis
-
-**Engineering Value**
-Demonstrates structured business-analytics thinking — every finding is tied back to a specific, profit-oriented recommendation rather than left as a raw chart.
-
-<br/>
-
-## 📌 Engineering Highlights
-
-- **Languages across audited repos:** Python, JavaScript, HTML, CSS, Jupyter Notebook
-- **Domains covered:** full-stack web systems · computer vision · geospatial algorithms · developer/security tooling · data analytics
-- **AI/ML exposure:** OpenCV-based image verification in production-style FastAPI service, with a documented YOLOv8 upgrade path; applied linear-regression trend analysis on public statistical data (Jupyter)
-- **Data analytics experience:** two end-to-end case studies spanning Python + Excel (retail profitability) and Python + Jupyter (time-series regression)
-- **Automation expertise:** two original CLI tools — one for safe, scanned, bulk repository publishing; one for code-to-documentation generation
-- **Open-source practice:** Apache-2.0 and MIT licensed repositories, structured READMEs with explicit architecture/limitations sections, pytest + E2E test coverage on the flagship project
-- **Profile footprint:** 14 public repositories on GitHub
-
-<br/>
-
-## 📊 GitHub Analytics Dashboard
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jelsingearun&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jelsingearun&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jelsingearun&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=jelsingearun&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jelsingearun&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" height="165" />
 
 </div>
 
-<br/>
+<!-- START_PROJECT_INVENTORY -->
+## Public Repository Inventory
 
-## 📈 Contribution Activity
+> **Automatically maintained:** this table is refreshed by GitHub Actions from public repository metadata. It shows repository names and metadata, not a source-code assessment or an inferred implementation status.
 
-<div align="center">
+<!-- This section is generated automatically. Do not edit between the markers. -->
+<!-- END_PROJECT_INVENTORY -->
 
-<!-- Activity graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jelsingearun&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
+## Contact
 
-<!-- Snake animation — requires enabling the platane/snk GitHub Action on this profile repo -->
-<img src="https://raw.githubusercontent.com/jelsingearun/jelsingearun/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake animation" />
-
-</div>
-
-> The snake animation renders once the [`platane/snk`](https://github.com/Platane/snk) GitHub Action is added to this repo's workflows — see the install steps in the automation script section below.
-
-<br/>
-
-## 🤝 Connect & Collaborate
-
-<div align="center">
-
-<a href="[https://www.linkedin.com/in/your-linkedin-handle](https://www.linkedin.com/in/arun-jelsinge-244949290/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:jelsingearun.2004@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="[https://your-portfolio-url.com](https://jelsinge-arun-portfolio.vercel.app/)"><img src="https://img.shields.io/badge/Portfolio-2EA9DF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/jelsingearun"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-**Open to fresher / entry-level Software Engineering, AI-ML, and Data Analytics roles.**
-If you're hiring or just want to talk shop about FastAPI, computer vision, or developer tooling — reach out.
-
-</div>
-
-<br/>
-
-## 🧾 Recruiter Snapshot
-
-| Area | Strength |
-|---|---|
-| **AI / ML** | Computer-vision integration (OpenCV + documented YOLOv8 path) in a production-style FastAPI service; applied regression modeling on public statistical data |
-| **Data Analysis** | Two end-to-end analytics case studies — retail profitability (Python + Excel) and time-series regression (Python + Jupyter) |
-| **Python** | Primary language across the majority of audited repos — backend APIs, CLI tooling, and data notebooks |
-| **Full-Stack Engineering** | FastAPI + MongoDB + React/Vite, with JWT auth, RBAC, and geospatial (H3) clustering |
-| **Automation & Tooling** | Built two original CLI tools from scratch — a security-aware repo publisher and a code-to-docx extractor |
-| **Security Awareness** | Custom secret-scanning + entropy-detection engine, documented with honest limitations and recommended complementary tools |
-| **Open Source Practice** | Apache-2.0 / MIT licensed repos, structured documentation, pytest + E2E coverage |
-
-<br/>
-
-<div align="center">
-<sub>This README was generated from a direct audit of <a href="https://github.com/jelsingearun">github.com/jelsingearun</a>'s public repositories. Every project, technology, and metric above is backed by repository evidence — nothing here is invented.</sub>
-</div>
+- **Email:** [jelsingearun.2004@gmail.com](mailto:jelsingearun.2004@gmail.com)
+- **LinkedIn:** [linkedin.com/in/arun-jelsinge-244949290](https://www.linkedin.com/in/arun-jelsinge-244949290/)
+- **Portfolio:** [jelsinge-arun-portfolio.vercel.app](https://jelsinge-arun-portfolio.vercel.app)
